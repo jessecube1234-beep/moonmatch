@@ -141,3 +141,26 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Moonmatch local data and generated products
+data/lunar_orbiter/*
+data/lroc/*
+data/lola/*
+!data/lunar_orbiter/.gitkeep
+!data/lroc/.gitkeep
+!data/lola/.gitkeep
+output/*
+!output/.gitkeep
